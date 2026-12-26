@@ -1,0 +1,42 @@
+GenericEntity Marker_US_North : "{1CA61020AC2D9239}Prefabs/Editor/MapMarker/MapMarkerDefault.et" {
+ components {
+  EH_MapIconComponent "{6595577697ED0CF1}" {
+   m_IconTexture "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+   m_IconName "flag"
+   m_ShowForEveryone 0
+   m_TargetFactions {
+    "US"
+   }
+   m_ShowOnlyOnSpecificGamemodeStates {
+    BRIEFING
+    GAME
+   }
+   m_ColorTint 0 0.125 0.502 1
+   m_Size 60
+   m_MarkerText "Старт US: північ"
+   m_IgnoreOwnerRotation 1
+  }
+ }
+ coords 3715.5 147.329 5892.9
+}
+GenericEntity Marker_US_East : "{1CA61020AC2D9239}Prefabs/Editor/MapMarker/MapMarkerDefault.et" {
+ components {
+  EH_MapIconComponent "{6595577697ED0CF1}" {
+   m_IconTexture "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+   m_IconName "flag"
+   m_ShowForEveryone 0
+   m_TargetFactions {
+    "US"
+   }
+   m_ShowOnlyOnSpecificGamemodeStates {
+    BRIEFING
+    GAME
+   }
+   m_ColorTint 0 0.125 0.502 1
+   m_Size 60
+   m_MarkerText "Старт US: схід"
+   m_IgnoreOwnerRotation 1
+  }
+ }
+ coords 5324.2 124.209 4442
+}

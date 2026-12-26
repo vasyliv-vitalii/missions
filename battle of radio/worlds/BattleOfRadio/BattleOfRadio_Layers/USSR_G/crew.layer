@@ -1,0 +1,32 @@
+SCR_AIGroup USSR_Crew : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 4178.848 68.927 3854.342
+ angles 0 -19.387 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE0000001F}Prefabs/Characters/USSR/Playable_USSR_CC.et"
+  "{6B3455AE00000020}Prefabs/Characters/USSR/Playable_USSR_Crew.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Екіпаж УАЗ"
+}
+Vehicle "6B34A61FAD7D3F4B" : "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et" {
+ coords 4133.405 82.159 3881.594
+ angles 7.406 -20.78 1.945
+}
+GenericEntity : "{6B3455AF00000007}Prefabs/Props/USSR/BOR_Box_Ammo_USSR.et" {
+ coords 4175.654 70.157 3856.311
+ angles 13.075 -20.772 -0.253
+}
+GenericEntity : "{6B3455AF00000008}Prefabs/Props/USSR/BOR_Box_Medical_USSR.et" {
+ coords 4177.05 69.857 3856.86
+ angles 18.391 -19.724 14.838
+}
+GenericEntity : "{6B3455AF00000009}Prefabs/Props/USSR/BOR_Box_Grenades_USSR.et" {
+ coords 4178.446 69.247 3857.411
+ angles 10.227 -20.786 16.407
+}

@@ -1,0 +1,21 @@
+GenericEntity Marker_USSR : "{1CA61020AC2D9239}Prefabs/Editor/MapMarker/MapMarkerDefault.et" {
+ components {
+  EH_MapIconComponent "{6595577697ED0CF1}" {
+   m_IconTexture "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+   m_IconName "defend"
+   m_ShowForEveryone 0
+   m_TargetFactions {
+    "USSR"
+   }
+   m_ShowOnlyOnSpecificGamemodeStates {
+    BRIEFING
+    GAME
+   }
+   m_ColorTint 0.6 0 0 1
+   m_Size 60
+   m_MarkerText "Спавн USSR"
+   m_IgnoreOwnerRotation 1
+  }
+ }
+ coords 4164.6 74.169 3862.5
+}

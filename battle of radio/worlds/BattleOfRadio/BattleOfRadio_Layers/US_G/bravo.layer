@@ -1,0 +1,34 @@
+SCR_AIGroup US_Bravo : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 5322.006 125.512 4441.035
+ angles 0 -95.045 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000004}Prefabs/Characters/US/Playable_US_SL.et"
+  "{6B3455AE00000005}Prefabs/Characters/US/Playable_US_TL.et"
+  "{6B3455AE00000006}Prefabs/Characters/US/Playable_US_AR.et"
+  "{6B3455AE00000007}Prefabs/Characters/US/Playable_US_GL.et"
+  "{6B3455AE00000009}Prefabs/Characters/US/Playable_US_LAT.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+  "{6B3455AE00000003}Prefabs/Characters/US/Playable_US_Medic.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Браво"
+}
+GenericEntity : "{6B3455AF00000001}Prefabs/Props/US/BOR_Box_Ammo_US.et" {
+ coords 5319.622 122.592 4434.043
+ angles -11.135 -93.558 -8.059
+}
+GenericEntity : "{6B3455AF00000002}Prefabs/Props/US/BOR_Box_Medical_US.et" {
+ coords 5319.487 122.769 4435.538
+ angles -9.355 -94.08 -6.394
+}
+GenericEntity : "{6B3455AF00000003}Prefabs/Props/US/BOR_Box_Grenades_US.et" {
+ coords 5319.354 122.931 4437.032
+ angles -11.104 -93.737 -7.165
+}

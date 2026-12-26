@@ -1,0 +1,32 @@
+GenericEntity : "{6B3455AF00000001}Prefabs/Props/US/BOR_Box_Ammo_US.et" {
+ coords 5318.013 125.275 4451.972
+ angles -2.829 -94.471 -13.004
+}
+GenericEntity : "{6B3455AF00000002}Prefabs/Props/US/BOR_Box_Medical_US.et" {
+ coords 5317.879 125.596 4453.465
+ angles -3.624 -94.349 -12.087
+}
+GenericEntity : "{6B3455AF00000003}Prefabs/Props/US/BOR_Box_Grenades_US.et" {
+ coords 5317.746 125.88 4454.959
+ angles -1.721 -94.832 -9.641
+}
+SCR_AIGroup US_Support : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 5319.708 126.284 4457.393
+ angles 0 -95.273 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000004}Prefabs/Characters/US/Playable_US_SL.et"
+  "{6B3455AE0000000A}Prefabs/Characters/US/Playable_US_MG.et"
+  "{6B3455AE0000000B}Prefabs/Characters/US/Playable_US_AMG.et"
+  "{6B3455AE0000000C}Prefabs/Characters/US/Playable_US_Sniper.et"
+  "{6B3455AE0000000D}Prefabs/Characters/US/Playable_US_Spotter.et"
+  "{6B3455AE00000009}Prefabs/Characters/US/Playable_US_LAT.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Підтримка"
+}

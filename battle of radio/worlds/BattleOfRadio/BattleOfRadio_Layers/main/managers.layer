@@ -19,7 +19,18 @@ SCR_AIWorld : "{70CCCF16487C927F}Prefabs/AI/SCR_AIWorld_Eden.et" {
   AIFormationDefinition "{6B3455AD00000085}" {
    Name "BOR_Row"
    Offsets {
-    0 0 0 -1.5 0 0 -3 0 0 -4.5 0 0 -6 0 0 -7.5 0 0 -9 0 0 -10.5 0 0 -12 0 0 -13.5 0 0 -15 0 0 -16.5 0 0
+    0 0 0
+    -1.5 0 0
+    -3 0 0
+    -4.5 0 0
+    -6 0 0
+    -7.5 0 0
+    -9 0 0
+    -10.5 0 0
+    -12 0 0
+    -13.5 0 0
+    -15 0 0
+    -16.5 0 0
    }
   }
  }
@@ -35,14 +46,15 @@ EH_LobbyGameMode EH_GameMode_Lobby1 : "{7240BE4FAD1572F0}Prefabs/MP/Modes/EH_Gam
    m_sDefenders "USSR"
    m_iBattleMinutes 60
   }
+  SCR_TimeAndWeatherHandlerComponent "{653B49D9D7FD4B59}" {
+   m_iStartingHours 11
+   m_bSFD_UseRealDate 1
+  }
  }
  coords 3841 170 4312
  m_aDisabledResourceTypes {
   SUPPLIES
  }
- m_MissionInfoLocation "Everon, Wolf Hill"
- m_CommonFreezetime 300
- m_ShowCommonFreezetimeForAll 1
  m_MissionDescriptions {
   EH_MissionDescription "{6B3455AD00000087}" {
    m_Layout "{6B3455ACC0000001}UI/layouts/BOR_MissionDescriptionText.layout"
@@ -53,7 +65,7 @@ EH_LobbyGameMode EH_GameMode_Lobby1 : "{7240BE4FAD1572F0}Prefabs/MP/Modes/EH_Gam
   EH_MissionDescription "{6B3455AD00000088}" {
    m_Layout "{6B3455ACC0000001}UI/layouts/BOR_MissionDescriptionText.layout"
    m_Title "Умовні позначки на мапі"
-   m_Text "-- Відступ за ЗЕЛЕНУ ЛІНІЮ заборонений: 30 секунд на повернення<br/>-- Оборона не відходить від вежі далі ніж на 700 м<br/>-- Червона зона: район радіовежі<br/>-- На початку бою 5 хвилин загального фризтайму"
+   m_Text "-- Відступ за ЗЕЛЕНУ ЛІНІЮ заборонений: 30 секунд на повернення<br/>-- Оборона не відходить від вежі далі ніж на 700 м<br/>-- Червона зона: район радіовежі<br/>-- На початку бою 5 хвилин фризтайму для атаки, оборона рухається вільно"
    m_ShowForEveryone 1
   }
   EH_MissionDescription "{6B3455AD00000089}" {
@@ -65,11 +77,15 @@ EH_LobbyGameMode EH_GameMode_Lobby1 : "{7240BE4FAD1572F0}Prefabs/MP/Modes/EH_Gam
   EH_MissionDescription "{6B3455AD0000008A}" {
    m_Layout "{6B3455ACC0000001}UI/layouts/BOR_MissionDescriptionText.layout"
    m_Title "Старт атаки"
-   m_Text "-- Сині зони: два старти атаки, на півночі та сході<br/>-- Їх бачить лише сторона атаки"
+   m_Text "-- Фіолетові зони: два старти атаки, на півночі та сході<br/>-- До кінця фризтайму (5 хвилин) виходити за них заборонено<br/>-- Їх бачить лише сторона атаки"
    m_ShowForEveryone 0
    m_TargetFactions {
     "US"
    }
   }
  }
+ m_MissionInfoLocation "Everon, Wolf Hill"
+ m_CommonFreezetime 300
+ m_ShowCommonFreezetimeForAll 1
+ m_iSFD_LoadPauseSeconds 45
 }

@@ -4,7 +4,7 @@
 
 | Папка | Карта | Режим | Залежності |
 |---|---|---|---|
-| [battle of radio](battle%20of%20radio/) | Everon, Wolf Hill | US (36) підриває радіовежу, USSR (34) обороняє, 60 хв | EchoLobby |
+| [battle of radio](battle%20of%20radio/) | Everon, Wolf Hill | US (36) підриває радіовежу, USSR (34) обороняє, 60 хв | EchoLobby, SFD EchoLobby Fixes |
 
 ## Як додати місію
 

@@ -1,0 +1,34 @@
+SCR_AIGroup USSR_1 : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 4158.957 76.687 3868.004
+ angles 0 -15.676 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000014}Prefabs/Characters/USSR/Playable_USSR_SL.et"
+  "{6B3455AE00000015}Prefabs/Characters/USSR/Playable_USSR_Sergeant.et"
+  "{6B3455AE00000016}Prefabs/Characters/USSR/Playable_USSR_AR.et"
+  "{6B3455AE00000017}Prefabs/Characters/USSR/Playable_USSR_GL.et"
+  "{6B3455AE00000019}Prefabs/Characters/USSR/Playable_USSR_LAT.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+  "{6B3455AE00000013}Prefabs/Characters/USSR/Playable_USSR_Medic.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "1 відділення"
+}
+GenericEntity : "{6B3455AF00000007}Prefabs/Props/USSR/BOR_Box_Ammo_USSR.et" {
+ coords 4151.578 79.189 3868.32
+ angles 5.729 -21.563 16.43
+}
+GenericEntity : "{6B3455AF00000008}Prefabs/Props/USSR/BOR_Box_Medical_USSR.et" {
+ coords 4152.973 78.758 3868.872
+ angles 5.808 -18.997 16.381
+}
+GenericEntity : "{6B3455AF00000009}Prefabs/Props/USSR/BOR_Box_Grenades_USSR.et" {
+ coords 4154.367 78.305 3869.42
+ angles 6.978 -19.914 18.541
+}

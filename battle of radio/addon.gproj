@@ -3,7 +3,7 @@ GameProject {
  GUID "6B3455ABB30F91B9"
  TITLE "battle of radio"
  Dependencies {
-  "58D0FB3206B6F859" "653ADE3A145FAAD9"
+  "58D0FB3206B6F859" "653ADE3A145FAAD9" "6B2F10D504E00CB1"
  }
  Configurations {
   GameProjectConfig PC {

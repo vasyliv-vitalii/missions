@@ -1,0 +1,49 @@
+GenericEntity : "{42894F191BC9EDE1}Prefabs/Props/Core/AmmoBox_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{670F36600529D92D}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/EquipmentBoxWooden_Launcher_01.xob"
+   Materials {
+    MaterialAssignClass "{58A0B19D96B070E6}" {
+     SourceMaterial "EquipmentBoxWooden_Launcher_01"
+     AssignedMaterial "{C90881A9C2B47209}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/Data/EquipmentBoxWooden_Launcher_01_USSR.emat"
+    }
+    MaterialAssignClass "{58A0B19D96B070C0}" {
+     SourceMaterial "EquipmentBoxWooden_decal"
+     AssignedMaterial "{17332645A86C9BA6}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/Data/EquipmentBoxWooden_decal_USSR.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+   Attributes SCR_ItemAttributeCollection "{5476CDB2EAD8225E}" {
+    ItemDisplayName SCR_InventoryUIInfo "{54F48AF1F3C103C1}" {
+     Name "Ящик: гранатомети"
+     Description "Ящик: гранатомети"
+    }
+   }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 10000000
+   MultiSlots {
+    MultiSlotConfiguration "{6B3455B000000026}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{722CE6FEC39EE896}Prefabs/Weapons/Launchers/RPG22/Launcher_RPG22.et"
+     }
+     NumSlots 4
+    }
+    MultiSlotConfiguration "{6B3455B000000027}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{32E12D322E107F1C}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VM.et"
+     }
+     NumSlots 4
+    }
+    MultiSlotConfiguration "{6B3455B000000028}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{609E216CBF8D0B68}Prefabs/Weapons/Ammo/Ammo_Rocket_PG7VL.et"
+     }
+     NumSlots 2
+    }
+   }
+   m_fMaxWeight 10000000
+  }
+ }
+}

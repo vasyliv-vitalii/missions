@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{99697135037D317E}UI/Textures/MissionThumbnails/SFD_Logo_uiuc.edds"
+ Configurations {
+  PNGResourceClass PC : "{D256EAFDC1226362}Configs/System/ResourceTypes/PC/TextureUIUncompressed.conf" {
+  }
+  PNGResourceClass XBOX_ONE : "{712BC6681ADE741A}Configs/System/ResourceTypes/XBOX_ONE/TextureUIUncompressed.conf" {
+  }
+  PNGResourceClass XBOX_SERIES : "{B613AECC9D415504}Configs/System/ResourceTypes/XBOX_SERIES/TextureUIUncompressed.conf" {
+  }
+  PNGResourceClass PS4 : "{9A726D592B629239}Configs/System/ResourceTypes/PS4/TextureUIUncompressed.conf" {
+  }
+  PNGResourceClass PS5 : "{30FCD9651534E6BB}Configs/System/ResourceTypes/PS5/TextureUIUncompressed.conf" {
+  }
+  PNGResourceClass HEADLESS : "{A677FEF8099B272E}Configs/System/ResourceTypes/HEADLESS/TextureUIUncompressed.conf" {
+  }
+ }
+}

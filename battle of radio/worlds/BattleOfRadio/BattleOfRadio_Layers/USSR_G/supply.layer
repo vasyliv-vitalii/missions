@@ -1,0 +1,12 @@
+Vehicle "6B34A61FAD7D4222" : "{16C1F16C9B053801}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport.et" {
+ coords 4140.31 80.895 3873.846
+ angles 0.149 -21.443 2.825
+}
+GenericEntity : "{6B3455AF0000000A}Prefabs/Props/USSR/BOR_Box_Launcher_USSR.et" {
+ coords 4158.583 77.082 3876.456
+ angles 8.172 -21.5 15.454
+}
+GenericEntity : "{6B3455AF0000000B}Prefabs/Props/USSR/BOR_Box_Equipment_USSR.et" {
+ coords 4160.444 76.548 3877.188
+ angles 8.799 -22.025 14.284
+}

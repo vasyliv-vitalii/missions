@@ -1,0 +1,45 @@
+GenericEntity : "{42894F191BC9EDE1}Prefabs/Props/Core/AmmoBox_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{26602B855125635D}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/EquipmentBoxWooden_Explosives_01.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+   Attributes SCR_ItemAttributeCollection "{5476CDB2EAD8225E}" {
+    ItemDisplayName SCR_InventoryUIInfo "{54F48AF1F3C103C1}" {
+     Name "Ящик: гранати"
+     Description "Ящик: гранати"
+    }
+   }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 10000000
+   MultiSlots {
+    MultiSlotConfiguration "{6B3455B00000000D}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{E8F00BF730225B00}Prefabs/Weapons/Grenades/Grenade_M67.et"
+     }
+     NumSlots 10
+    }
+    MultiSlotConfiguration "{6B3455B00000000E}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{9DB69176CEF0EE97}Prefabs/Weapons/Grenades/Smoke_ANM8HC.et"
+     }
+     NumSlots 8
+    }
+    MultiSlotConfiguration "{6B3455B00000000F}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{D41D22DD1B8E921E}Prefabs/Weapons/Grenades/M18/Smoke_M18_Green.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{6B3455B000000010}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{3343A055A83CB30D}Prefabs/Weapons/Grenades/M18/Smoke_M18_Red.et"
+     }
+     NumSlots 2
+    }
+   }
+   m_fMaxWeight 10000000
+  }
+ }
+}

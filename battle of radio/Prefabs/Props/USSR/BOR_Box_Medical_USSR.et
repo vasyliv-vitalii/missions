@@ -1,0 +1,61 @@
+GenericEntity : "{42894F191BC9EDE1}Prefabs/Props/Core/AmmoBox_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{FE31750973EA92C7}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/EquipmentBoxWooden_Medical_01.xob"
+   Materials {
+    MaterialAssignClass "{58A0B19DE4331A9D}" {
+     SourceMaterial "EquipmentBoxWooden_Medical_01"
+     AssignedMaterial "{F040F802F02B0D96}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/Data/EquipmentBoxWooden_Medical_01_USSR.emat"
+    }
+    MaterialAssignClass "{58A0B19DE4331A7C}" {
+     SourceMaterial "EquipmentBoxWooden_decal"
+     AssignedMaterial "{17332645A86C9BA6}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/Data/EquipmentBoxWooden_decal_USSR.emat"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+   Attributes SCR_ItemAttributeCollection "{5476CDB2EAD8225E}" {
+    ItemDisplayName SCR_InventoryUIInfo "{54F48AF1F3C103C1}" {
+     Name "Ящик: медицина"
+     Description "Ящик: медицина"
+    }
+   }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 10000000
+   MultiSlots {
+    MultiSlotConfiguration "{6B3455B00000001F}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et"
+     }
+     NumSlots 16
+    }
+    MultiSlotConfiguration "{6B3455B000000020}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et"
+     }
+     NumSlots 8
+    }
+    MultiSlotConfiguration "{6B3455B000000021}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et"
+     }
+     NumSlots 8
+    }
+    MultiSlotConfiguration "{6B3455B000000022}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{527D7C5D2E476BDC}Prefabs/Items/Medicine/SalineBag_01/SalineBag_USSR_01.et"
+     }
+     NumSlots 6
+    }
+    MultiSlotConfiguration "{6B3455B000000023}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{21EF98BFC1EB3793}Prefabs/Items/Equipment/Kits/MedicalKit_01/MedicalKit_01_USSR.et"
+     }
+     NumSlots 1
+    }
+   }
+   m_fMaxWeight 10000000
+  }
+ }
+}

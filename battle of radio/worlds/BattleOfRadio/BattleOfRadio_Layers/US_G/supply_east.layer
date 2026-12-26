@@ -1,0 +1,18 @@
+GenericEntity : "{6B3455AF00000005}Prefabs/Props/US/BOR_Box_Launcher_US.et" {
+ coords 5318.369 123.642 4443.4
+ angles -4.425 -94.252 -11.163
+}
+GenericEntity : "{6B3455AF00000006}Prefabs/Props/US/BOR_Box_Equipment_US.et" {
+ coords 5318.504 123.988 4445.429
+ angles -3.569 -94.416 -11.229
+}
+$grp Vehicle : "{F1FBD0972FA5FE09}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transport.et" {
+ "6B34A61FAD7CFFBE" {
+  coords 5313.963 120.877 4430.866
+  angles -7.163 -90.208 -10.514
+ }
+ "6B34A61FAD7CFFA6" {
+  coords 5313.534 121.851 4436.24
+  angles -8.591 -93.58 -9.142
+ }
+}

@@ -1,3 +1,372 @@
+$grp PolylineShapeEntity : "{A0AD7F1AF845B9D2}Prefabs/Zones/EH_Polyline_KillZone.et" {
+ Zone_Green_US {
+  components {
+   EH_KillZoneComponent "{65952494C382FF7B}" {
+    m_TargetFactions {
+     "US"
+    }
+    m_DeathTimer 30
+    m_Reversive 0
+    m_KillZoneLifetime 0
+   }
+   EH_MapOverlayComponent "{65952494CB1125F9}" {
+    m_FillTexture "{8A855874B4EE1A08}Assets/Images/Polyzone/DiagonalHatchPattern.edds"
+    m_FillColor 0.12 0.55 0.14 0.22
+    m_OutlineColor 0.05 0.42 0.08 1
+    m_OutlineWidth 4
+    m_ShowForEveryone 0
+    m_TargetFactions {
+     ""
+     "US"
+    }
+    m_FillOutside 1
+   }
+  }
+  coords 3841 100 4600
+  Points {
+   ShapePoint "{6B3455AD00000019}" {
+    Position -941 0 -1150
+   }
+   ShapePoint "{6B3455AD0000001A}" {
+    Position 1859 0 -1150
+   }
+   ShapePoint "{6B3455AD0000001B}" {
+    Position 1859 0 1650
+   }
+   ShapePoint "{6B3455AD0000001C}" {
+    Position -941 0 1650
+   }
+  }
+  IsClosed 1
+ }
+ Zone_Green_USSR {
+  components {
+   EH_KillZoneComponent "{65952494C382FF7B}" {
+    m_TargetFactions {
+     "USSR"
+    }
+    m_DeathTimer 30
+    m_Reversive 0
+    m_KillZoneLifetime 0
+   }
+   EH_MapOverlayComponent "{65952494CB1125F9}" {
+    m_FillColor 0.12 0.55 0.14 0
+    m_OutlineColor 0.05 0.42 0.08 1
+    m_OutlineWidth 3
+    m_ShowForEveryone 0
+    m_TargetFactions {
+     "USSR"
+    }
+   }
+  }
+  coords 3841 100 4312
+  Points {
+   ShapePoint "{6B3455AD0000001D}" {
+    Position 0 0 700
+   }
+   ShapePoint "{6B3455AD0000001E}" {
+    Position 136.563 0 686.55
+   }
+   ShapePoint "{6B3455AD0000001F}" {
+    Position 267.878 0 646.716
+   }
+   ShapePoint "{6B3455AD00000020}" {
+    Position 388.899 0 582.029
+   }
+   ShapePoint "{6B3455AD00000021}" {
+    Position 494.975 0 494.975
+   }
+   ShapePoint "{6B3455AD00000022}" {
+    Position 582.029 0 388.899
+   }
+   ShapePoint "{6B3455AD00000023}" {
+    Position 646.716 0 267.878
+   }
+   ShapePoint "{6B3455AD00000024}" {
+    Position 686.55 0 136.563
+   }
+   ShapePoint "{6B3455AD00000025}" {
+    Position 700 0 0
+   }
+   ShapePoint "{6B3455AD00000026}" {
+    Position 686.55 0 -136.563
+   }
+   ShapePoint "{6B3455AD00000027}" {
+    Position 646.716 0 -267.878
+   }
+   ShapePoint "{6B3455AD00000028}" {
+    Position 582.029 0 -388.899
+   }
+   ShapePoint "{6B3455AD00000029}" {
+    Position 494.975 0 -494.975
+   }
+   ShapePoint "{6B3455AD0000002A}" {
+    Position 388.899 0 -582.029
+   }
+   ShapePoint "{6B3455AD0000002B}" {
+    Position 267.878 0 -646.716
+   }
+   ShapePoint "{6B3455AD0000002C}" {
+    Position 136.563 0 -686.55
+   }
+   ShapePoint "{6B3455AD0000002D}" {
+    Position 0 0 -700
+   }
+   ShapePoint "{6B3455AD0000002E}" {
+    Position -136.563 0 -686.55
+   }
+   ShapePoint "{6B3455AD0000002F}" {
+    Position -267.878 0 -646.716
+   }
+   ShapePoint "{6B3455AD00000030}" {
+    Position -388.899 0 -582.029
+   }
+   ShapePoint "{6B3455AD00000031}" {
+    Position -494.975 0 -494.975
+   }
+   ShapePoint "{6B3455AD00000032}" {
+    Position -582.029 0 -388.899
+   }
+   ShapePoint "{6B3455AD00000033}" {
+    Position -646.716 0 -267.878
+   }
+   ShapePoint "{6B3455AD00000034}" {
+    Position -686.55 0 -136.563
+   }
+   ShapePoint "{6B3455AD00000035}" {
+    Position -700 0 0
+   }
+   ShapePoint "{6B3455AD00000036}" {
+    Position -686.55 0 136.563
+   }
+   ShapePoint "{6B3455AD00000037}" {
+    Position -646.716 0 267.878
+   }
+   ShapePoint "{6B3455AD00000038}" {
+    Position -582.029 0 388.899
+   }
+   ShapePoint "{6B3455AD00000039}" {
+    Position -494.975 0 494.975
+   }
+   ShapePoint "{6B3455AD0000003A}" {
+    Position -388.899 0 582.029
+   }
+   ShapePoint "{6B3455AD0000003B}" {
+    Position -267.878 0 646.716
+   }
+   ShapePoint "{6B3455AD0000003C}" {
+    Position -136.563 0 686.55
+   }
+  }
+  IsClosed 1
+ }
+}
+$grp PolylineShapeEntity : "{A8D15446E4C69F6A}Prefabs/Zones/EH_Polyline_FreezeZone.et" {
+ Freeze_US_North {
+  components {
+   EH_FreezeZoneComponent "{6585191F244FE7AA}" {
+    m_TargetFactions {
+     "US"
+    }
+    m_DeathTimer 15
+    m_CountdownSeconds -1
+    m_DisableShootingInside 1
+    m_DisableVehiclesInside 1
+   }
+   EH_MapOverlayComponent "{6585191F273ADE4B}" {
+    m_FillColor 0.251 0 0.502 0.3
+    m_OutlineColor 0.251 0 0.502 1
+    m_OutlineWidth 3
+    m_ShowForEveryone 0
+    m_TargetFactions {
+     "US"
+    }
+    m_ShowOnlyOnSpecificGamemodeStates {
+     BRIEFING
+     GAME
+    }
+   }
+  }
+  coords 3715.5 100 5892.9
+  Points {
+   ShapePoint "{6B3455AD0000003D}" {
+    Position 0 0 120
+   }
+   ShapePoint "{6B3455AD0000003E}" {
+    Position 31.058 0 115.912
+   }
+   ShapePoint "{6B3455AD0000003F}" {
+    Position 60 0 103.924
+   }
+   ShapePoint "{6B3455AD00000040}" {
+    Position 84.852 0 84.852
+   }
+   ShapePoint "{6B3455AD00000041}" {
+    Position 103.924 0 60
+   }
+   ShapePoint "{6B3455AD00000042}" {
+    Position 115.912 0 31.058
+   }
+   ShapePoint "{6B3455AD00000043}" {
+    Position 120 0 0
+   }
+   ShapePoint "{6B3455AD00000044}" {
+    Position 115.912 0 -31.058
+   }
+   ShapePoint "{6B3455AD00000045}" {
+    Position 103.924 0 -60
+   }
+   ShapePoint "{6B3455AD00000046}" {
+    Position 84.852 0 -84.852
+   }
+   ShapePoint "{6B3455AD00000047}" {
+    Position 60 0 -103.924
+   }
+   ShapePoint "{6B3455AD00000048}" {
+    Position 31.058 0 -115.912
+   }
+   ShapePoint "{6B3455AD00000049}" {
+    Position 0 0 -120
+   }
+   ShapePoint "{6B3455AD0000004A}" {
+    Position -31.058 0 -115.912
+   }
+   ShapePoint "{6B3455AD0000004B}" {
+    Position -60 0 -103.924
+   }
+   ShapePoint "{6B3455AD0000004C}" {
+    Position -84.852 0 -84.852
+   }
+   ShapePoint "{6B3455AD0000004D}" {
+    Position -103.924 0 -60
+   }
+   ShapePoint "{6B3455AD0000004E}" {
+    Position -115.912 0 -31.058
+   }
+   ShapePoint "{6B3455AD0000004F}" {
+    Position -120 0 0
+   }
+   ShapePoint "{6B3455AD00000050}" {
+    Position -115.912 0 31.058
+   }
+   ShapePoint "{6B3455AD00000051}" {
+    Position -103.924 0 60
+   }
+   ShapePoint "{6B3455AD00000052}" {
+    Position -84.852 0 84.852
+   }
+   ShapePoint "{6B3455AD00000053}" {
+    Position -60 0 103.924
+   }
+   ShapePoint "{6B3455AD00000054}" {
+    Position -31.058 0 115.912
+   }
+  }
+  IsClosed 1
+ }
+ Freeze_US_East {
+  components {
+   EH_FreezeZoneComponent "{6585191F244FE7AA}" {
+    m_TargetFactions {
+     "US"
+    }
+    m_DeathTimer 15
+    m_CountdownSeconds -1
+    m_DisableShootingInside 1
+    m_DisableVehiclesInside 1
+   }
+   EH_MapOverlayComponent "{6585191F273ADE4B}" {
+    m_FillColor 0.251 0 0.502 0.3
+    m_OutlineColor 0.251 0 0.502 1
+    m_OutlineWidth 3
+    m_ShowForEveryone 0
+    m_TargetFactions {
+     "US"
+    }
+    m_ShowOnlyOnSpecificGamemodeStates {
+     BRIEFING
+     GAME
+    }
+   }
+  }
+  coords 5324.2 100 4442
+  Points {
+   ShapePoint "{6B3455AD00000055}" {
+    Position 0 0 120
+   }
+   ShapePoint "{6B3455AD00000056}" {
+    Position 31.058 0 115.912
+   }
+   ShapePoint "{6B3455AD00000057}" {
+    Position 60 0 103.924
+   }
+   ShapePoint "{6B3455AD00000058}" {
+    Position 84.852 0 84.852
+   }
+   ShapePoint "{6B3455AD00000059}" {
+    Position 103.924 0 60
+   }
+   ShapePoint "{6B3455AD0000005A}" {
+    Position 115.912 0 31.058
+   }
+   ShapePoint "{6B3455AD0000005B}" {
+    Position 120 0 0
+   }
+   ShapePoint "{6B3455AD0000005C}" {
+    Position 115.912 0 -31.058
+   }
+   ShapePoint "{6B3455AD0000005D}" {
+    Position 103.924 0 -60
+   }
+   ShapePoint "{6B3455AD0000005E}" {
+    Position 84.852 0 -84.852
+   }
+   ShapePoint "{6B3455AD0000005F}" {
+    Position 60 0 -103.924
+   }
+   ShapePoint "{6B3455AD00000060}" {
+    Position 31.058 0 -115.912
+   }
+   ShapePoint "{6B3455AD00000061}" {
+    Position 0 0 -120
+   }
+   ShapePoint "{6B3455AD00000062}" {
+    Position -31.058 0 -115.912
+   }
+   ShapePoint "{6B3455AD00000063}" {
+    Position -60 0 -103.924
+   }
+   ShapePoint "{6B3455AD00000064}" {
+    Position -84.852 0 -84.852
+   }
+   ShapePoint "{6B3455AD00000065}" {
+    Position -103.924 0 -60
+   }
+   ShapePoint "{6B3455AD00000066}" {
+    Position -115.912 0 -31.058
+   }
+   ShapePoint "{6B3455AD00000067}" {
+    Position -120 0 0
+   }
+   ShapePoint "{6B3455AD00000068}" {
+    Position -115.912 0 31.058
+   }
+   ShapePoint "{6B3455AD00000069}" {
+    Position -103.924 0 60
+   }
+   ShapePoint "{6B3455AD0000006A}" {
+    Position -84.852 0 84.852
+   }
+   ShapePoint "{6B3455AD0000006B}" {
+    Position -60 0 103.924
+   }
+   ShapePoint "{6B3455AD0000006C}" {
+    Position -31.058 0 115.912
+   }
+  }
+  IsClosed 1
+ }
+}
 PolylineShapeEntity Zone_Red_Tower : "{DAF19B75A7EF14E6}Prefabs/Zones/EH_Polyline_Zone.et" {
  components {
   EH_MapOverlayComponent "{65CF4E9A3C1D359A}" {
@@ -5,540 +374,84 @@ PolylineShapeEntity Zone_Red_Tower : "{DAF19B75A7EF14E6}Prefabs/Zones/EH_Polylin
    m_OutlineColor 0.9 0 0 1
    m_OutlineWidth 3
    m_ShowForEveryone 1
+   m_TargetFactions {
+    ""
+   }
   }
  }
  coords 3841 100 4312
  Points {
   ShapePoint "{6B3455AD00000001}" {
-   Position 0.000 0 300.000
+   Position 0 0 300
   }
   ShapePoint "{6B3455AD00000002}" {
    Position 77.646 0 289.778
   }
   ShapePoint "{6B3455AD00000003}" {
-   Position 150.000 0 259.808
+   Position 150 0 259.808
   }
   ShapePoint "{6B3455AD00000004}" {
    Position 212.132 0 212.132
   }
   ShapePoint "{6B3455AD00000005}" {
-   Position 259.808 0 150.000
+   Position 259.808 0 150
   }
   ShapePoint "{6B3455AD00000006}" {
    Position 289.778 0 77.646
   }
   ShapePoint "{6B3455AD00000007}" {
-   Position 300.000 0 0.000
+   Position 300 0 0
   }
   ShapePoint "{6B3455AD00000008}" {
    Position 289.778 0 -77.646
   }
   ShapePoint "{6B3455AD00000009}" {
-   Position 259.808 0 -150.000
+   Position 259.808 0 -150
   }
   ShapePoint "{6B3455AD0000000A}" {
    Position 212.132 0 -212.132
   }
   ShapePoint "{6B3455AD0000000B}" {
-   Position 150.000 0 -259.808
+   Position 150 0 -259.808
   }
   ShapePoint "{6B3455AD0000000C}" {
    Position 77.646 0 -289.778
   }
   ShapePoint "{6B3455AD0000000D}" {
-   Position 0.000 0 -300.000
+   Position 0 0 -300
   }
   ShapePoint "{6B3455AD0000000E}" {
    Position -77.646 0 -289.778
   }
   ShapePoint "{6B3455AD0000000F}" {
-   Position -150.000 0 -259.808
+   Position -150 0 -259.808
   }
   ShapePoint "{6B3455AD00000010}" {
    Position -212.132 0 -212.132
   }
   ShapePoint "{6B3455AD00000011}" {
-   Position -259.808 0 -150.000
+   Position -259.808 0 -150
   }
   ShapePoint "{6B3455AD00000012}" {
    Position -289.778 0 -77.646
   }
   ShapePoint "{6B3455AD00000013}" {
-   Position -300.000 0 0.000
+   Position -300 0 0
   }
   ShapePoint "{6B3455AD00000014}" {
    Position -289.778 0 77.646
   }
   ShapePoint "{6B3455AD00000015}" {
-   Position -259.808 0 150.000
+   Position -259.808 0 150
   }
   ShapePoint "{6B3455AD00000016}" {
    Position -212.132 0 212.132
   }
   ShapePoint "{6B3455AD00000017}" {
-   Position -150.000 0 259.808
+   Position -150 0 259.808
   }
   ShapePoint "{6B3455AD00000018}" {
    Position -77.646 0 289.778
-  }
- }
- IsClosed 1
-}
-PolylineShapeEntity Zone_Green_US : "{A0AD7F1AF845B9D2}Prefabs/Zones/EH_Polyline_KillZone.et" {
- components {
-  EH_KillZoneComponent "{65952494C382FF7B}" {
-   m_TargetFactions {
-    "US"
-   }
-   m_DeathTimer 30
-   m_Reversive 0
-   m_KillZoneLifetime 0
-  }
-  EH_MapOverlayComponent "{65952494CB1125F9}" {
-   m_FillTexture "{8A855874B4EE1A08}Assets/Images/Polyzone/DiagonalHatchPattern.edds"
-   m_FillOutside 1
-   m_FillColor 0.12 0.55 0.14 0.22
-   m_OutlineColor 0.05 0.42 0.08 1
-   m_OutlineWidth 4
-   m_ShowForEveryone 1
-  }
- }
- coords 3841 100 4600
- Points {
-  ShapePoint "{6B3455AD00000019}" {
-   Position -941.000 0 -1150.000
-  }
-  ShapePoint "{6B3455AD0000001A}" {
-   Position 1859.000 0 -1150.000
-  }
-  ShapePoint "{6B3455AD0000001B}" {
-   Position 1859.000 0 1650.000
-  }
-  ShapePoint "{6B3455AD0000001C}" {
-   Position -941.000 0 1650.000
-  }
- }
- IsClosed 1
-}
-PolylineShapeEntity Zone_Green_USSR : "{A0AD7F1AF845B9D2}Prefabs/Zones/EH_Polyline_KillZone.et" {
- components {
-  EH_KillZoneComponent "{65952494C382FF7B}" {
-   m_TargetFactions {
-    "USSR"
-   }
-   m_DeathTimer 30
-   m_Reversive 0
-   m_KillZoneLifetime 0
-  }
-  EH_MapOverlayComponent "{65952494CB1125F9}" {
-   m_FillColor 0.12 0.55 0.14 0
-   m_OutlineColor 0.05 0.42 0.08 1
-   m_OutlineWidth 3
-   m_ShowForEveryone 0
-   m_TargetFactions {
-    "USSR"
-   }
-  }
- }
- coords 3841 100 4312
- Points {
-  ShapePoint "{6B3455AD0000001D}" {
-   Position 0.000 0 700.000
-  }
-  ShapePoint "{6B3455AD0000001E}" {
-   Position 136.563 0 686.550
-  }
-  ShapePoint "{6B3455AD0000001F}" {
-   Position 267.878 0 646.716
-  }
-  ShapePoint "{6B3455AD00000020}" {
-   Position 388.899 0 582.029
-  }
-  ShapePoint "{6B3455AD00000021}" {
-   Position 494.975 0 494.975
-  }
-  ShapePoint "{6B3455AD00000022}" {
-   Position 582.029 0 388.899
-  }
-  ShapePoint "{6B3455AD00000023}" {
-   Position 646.716 0 267.878
-  }
-  ShapePoint "{6B3455AD00000024}" {
-   Position 686.550 0 136.563
-  }
-  ShapePoint "{6B3455AD00000025}" {
-   Position 700.000 0 0.000
-  }
-  ShapePoint "{6B3455AD00000026}" {
-   Position 686.550 0 -136.563
-  }
-  ShapePoint "{6B3455AD00000027}" {
-   Position 646.716 0 -267.878
-  }
-  ShapePoint "{6B3455AD00000028}" {
-   Position 582.029 0 -388.899
-  }
-  ShapePoint "{6B3455AD00000029}" {
-   Position 494.975 0 -494.975
-  }
-  ShapePoint "{6B3455AD0000002A}" {
-   Position 388.899 0 -582.029
-  }
-  ShapePoint "{6B3455AD0000002B}" {
-   Position 267.878 0 -646.716
-  }
-  ShapePoint "{6B3455AD0000002C}" {
-   Position 136.563 0 -686.550
-  }
-  ShapePoint "{6B3455AD0000002D}" {
-   Position 0.000 0 -700.000
-  }
-  ShapePoint "{6B3455AD0000002E}" {
-   Position -136.563 0 -686.550
-  }
-  ShapePoint "{6B3455AD0000002F}" {
-   Position -267.878 0 -646.716
-  }
-  ShapePoint "{6B3455AD00000030}" {
-   Position -388.899 0 -582.029
-  }
-  ShapePoint "{6B3455AD00000031}" {
-   Position -494.975 0 -494.975
-  }
-  ShapePoint "{6B3455AD00000032}" {
-   Position -582.029 0 -388.899
-  }
-  ShapePoint "{6B3455AD00000033}" {
-   Position -646.716 0 -267.878
-  }
-  ShapePoint "{6B3455AD00000034}" {
-   Position -686.550 0 -136.563
-  }
-  ShapePoint "{6B3455AD00000035}" {
-   Position -700.000 0 0.000
-  }
-  ShapePoint "{6B3455AD00000036}" {
-   Position -686.550 0 136.563
-  }
-  ShapePoint "{6B3455AD00000037}" {
-   Position -646.716 0 267.878
-  }
-  ShapePoint "{6B3455AD00000038}" {
-   Position -582.029 0 388.899
-  }
-  ShapePoint "{6B3455AD00000039}" {
-   Position -494.975 0 494.975
-  }
-  ShapePoint "{6B3455AD0000003A}" {
-   Position -388.899 0 582.029
-  }
-  ShapePoint "{6B3455AD0000003B}" {
-   Position -267.878 0 646.716
-  }
-  ShapePoint "{6B3455AD0000003C}" {
-   Position -136.563 0 686.550
-  }
- }
- IsClosed 1
-}
-PolylineShapeEntity Freeze_US_North : "{A8D15446E4C69F6A}Prefabs/Zones/EH_Polyline_FreezeZone.et" {
- components {
-  EH_FreezeZoneComponent "{6585191F244FE7AA}" {
-   m_TargetFactions {
-    "US"
-   }
-   m_DeathTimer 15
-   m_CountdownSeconds -1
-   m_DisableShootingInside 1
-   m_DisableVehiclesInside 1
-  }
-  EH_MapOverlayComponent "{6585191F273ADE4B}" {
-   m_ShowOnlyOnSpecificGamemodeStates {
-    BRIEFING
-    GAME
-   }
-   m_FillColor 0.1 0.35 0.85 0.45
-   m_OutlineColor 0.05 0.25 0.9 1
-   m_OutlineWidth 3
-   m_ShowForEveryone 0
-   m_TargetFactions {
-    "US"
-   }
-  }
- }
- coords 3721 100 5890
- Points {
-  ShapePoint "{6B3455AD0000003D}" {
-   Position 0.000 0 60.000
-  }
-  ShapePoint "{6B3455AD0000003E}" {
-   Position 15.529 0 57.956
-  }
-  ShapePoint "{6B3455AD0000003F}" {
-   Position 30.000 0 51.962
-  }
-  ShapePoint "{6B3455AD00000040}" {
-   Position 42.426 0 42.426
-  }
-  ShapePoint "{6B3455AD00000041}" {
-   Position 51.962 0 30.000
-  }
-  ShapePoint "{6B3455AD00000042}" {
-   Position 57.956 0 15.529
-  }
-  ShapePoint "{6B3455AD00000043}" {
-   Position 60.000 0 0.000
-  }
-  ShapePoint "{6B3455AD00000044}" {
-   Position 57.956 0 -15.529
-  }
-  ShapePoint "{6B3455AD00000045}" {
-   Position 51.962 0 -30.000
-  }
-  ShapePoint "{6B3455AD00000046}" {
-   Position 42.426 0 -42.426
-  }
-  ShapePoint "{6B3455AD00000047}" {
-   Position 30.000 0 -51.962
-  }
-  ShapePoint "{6B3455AD00000048}" {
-   Position 15.529 0 -57.956
-  }
-  ShapePoint "{6B3455AD00000049}" {
-   Position 0.000 0 -60.000
-  }
-  ShapePoint "{6B3455AD0000004A}" {
-   Position -15.529 0 -57.956
-  }
-  ShapePoint "{6B3455AD0000004B}" {
-   Position -30.000 0 -51.962
-  }
-  ShapePoint "{6B3455AD0000004C}" {
-   Position -42.426 0 -42.426
-  }
-  ShapePoint "{6B3455AD0000004D}" {
-   Position -51.962 0 -30.000
-  }
-  ShapePoint "{6B3455AD0000004E}" {
-   Position -57.956 0 -15.529
-  }
-  ShapePoint "{6B3455AD0000004F}" {
-   Position -60.000 0 0.000
-  }
-  ShapePoint "{6B3455AD00000050}" {
-   Position -57.956 0 15.529
-  }
-  ShapePoint "{6B3455AD00000051}" {
-   Position -51.962 0 30.000
-  }
-  ShapePoint "{6B3455AD00000052}" {
-   Position -42.426 0 42.426
-  }
-  ShapePoint "{6B3455AD00000053}" {
-   Position -30.000 0 51.962
-  }
-  ShapePoint "{6B3455AD00000054}" {
-   Position -15.529 0 57.956
-  }
- }
- IsClosed 1
-}
-PolylineShapeEntity Freeze_US_East : "{A8D15446E4C69F6A}Prefabs/Zones/EH_Polyline_FreezeZone.et" {
- components {
-  EH_FreezeZoneComponent "{6585191F244FE7AA}" {
-   m_TargetFactions {
-    "US"
-   }
-   m_DeathTimer 15
-   m_CountdownSeconds -1
-   m_DisableShootingInside 1
-   m_DisableVehiclesInside 1
-  }
-  EH_MapOverlayComponent "{6585191F273ADE4B}" {
-   m_ShowOnlyOnSpecificGamemodeStates {
-    BRIEFING
-    GAME
-   }
-   m_FillColor 0.1 0.35 0.85 0.45
-   m_OutlineColor 0.05 0.25 0.9 1
-   m_OutlineWidth 3
-   m_ShowForEveryone 0
-   m_TargetFactions {
-    "US"
-   }
-  }
- }
- coords 5380 100 4450
- Points {
-  ShapePoint "{6B3455AD00000055}" {
-   Position 0.000 0 60.000
-  }
-  ShapePoint "{6B3455AD00000056}" {
-   Position 15.529 0 57.956
-  }
-  ShapePoint "{6B3455AD00000057}" {
-   Position 30.000 0 51.962
-  }
-  ShapePoint "{6B3455AD00000058}" {
-   Position 42.426 0 42.426
-  }
-  ShapePoint "{6B3455AD00000059}" {
-   Position 51.962 0 30.000
-  }
-  ShapePoint "{6B3455AD0000005A}" {
-   Position 57.956 0 15.529
-  }
-  ShapePoint "{6B3455AD0000005B}" {
-   Position 60.000 0 0.000
-  }
-  ShapePoint "{6B3455AD0000005C}" {
-   Position 57.956 0 -15.529
-  }
-  ShapePoint "{6B3455AD0000005D}" {
-   Position 51.962 0 -30.000
-  }
-  ShapePoint "{6B3455AD0000005E}" {
-   Position 42.426 0 -42.426
-  }
-  ShapePoint "{6B3455AD0000005F}" {
-   Position 30.000 0 -51.962
-  }
-  ShapePoint "{6B3455AD00000060}" {
-   Position 15.529 0 -57.956
-  }
-  ShapePoint "{6B3455AD00000061}" {
-   Position 0.000 0 -60.000
-  }
-  ShapePoint "{6B3455AD00000062}" {
-   Position -15.529 0 -57.956
-  }
-  ShapePoint "{6B3455AD00000063}" {
-   Position -30.000 0 -51.962
-  }
-  ShapePoint "{6B3455AD00000064}" {
-   Position -42.426 0 -42.426
-  }
-  ShapePoint "{6B3455AD00000065}" {
-   Position -51.962 0 -30.000
-  }
-  ShapePoint "{6B3455AD00000066}" {
-   Position -57.956 0 -15.529
-  }
-  ShapePoint "{6B3455AD00000067}" {
-   Position -60.000 0 0.000
-  }
-  ShapePoint "{6B3455AD00000068}" {
-   Position -57.956 0 15.529
-  }
-  ShapePoint "{6B3455AD00000069}" {
-   Position -51.962 0 30.000
-  }
-  ShapePoint "{6B3455AD0000006A}" {
-   Position -42.426 0 42.426
-  }
-  ShapePoint "{6B3455AD0000006B}" {
-   Position -30.000 0 51.962
-  }
-  ShapePoint "{6B3455AD0000006C}" {
-   Position -15.529 0 57.956
-  }
- }
- IsClosed 1
-}
-PolylineShapeEntity Freeze_USSR : "{A8D15446E4C69F6A}Prefabs/Zones/EH_Polyline_FreezeZone.et" {
- components {
-  EH_FreezeZoneComponent "{6585191F244FE7AA}" {
-   m_TargetFactions {
-    "USSR"
-   }
-   m_DeathTimer 15
-   m_CountdownSeconds -1
-   m_DisableShootingInside 1
-   m_DisableVehiclesInside 1
-  }
-  EH_MapOverlayComponent "{6585191F273ADE4B}" {
-   m_FillColor 0.85 0.05 0.05 0.35
-   m_OutlineColor 0.9 0 0 1
-   m_OutlineWidth 3
-   m_ShowForEveryone 0
-   m_TargetFactions {
-    "USSR"
-   }
-  }
- }
- coords 3776 100 4477
- Points {
-  ShapePoint "{6B3455AD0000006D}" {
-   Position 0.000 0 60.000
-  }
-  ShapePoint "{6B3455AD0000006E}" {
-   Position 15.529 0 57.956
-  }
-  ShapePoint "{6B3455AD0000006F}" {
-   Position 30.000 0 51.962
-  }
-  ShapePoint "{6B3455AD00000070}" {
-   Position 42.426 0 42.426
-  }
-  ShapePoint "{6B3455AD00000071}" {
-   Position 51.962 0 30.000
-  }
-  ShapePoint "{6B3455AD00000072}" {
-   Position 57.956 0 15.529
-  }
-  ShapePoint "{6B3455AD00000073}" {
-   Position 60.000 0 0.000
-  }
-  ShapePoint "{6B3455AD00000074}" {
-   Position 57.956 0 -15.529
-  }
-  ShapePoint "{6B3455AD00000075}" {
-   Position 51.962 0 -30.000
-  }
-  ShapePoint "{6B3455AD00000076}" {
-   Position 42.426 0 -42.426
-  }
-  ShapePoint "{6B3455AD00000077}" {
-   Position 30.000 0 -51.962
-  }
-  ShapePoint "{6B3455AD00000078}" {
-   Position 15.529 0 -57.956
-  }
-  ShapePoint "{6B3455AD00000079}" {
-   Position 0.000 0 -60.000
-  }
-  ShapePoint "{6B3455AD0000007A}" {
-   Position -15.529 0 -57.956
-  }
-  ShapePoint "{6B3455AD0000007B}" {
-   Position -30.000 0 -51.962
-  }
-  ShapePoint "{6B3455AD0000007C}" {
-   Position -42.426 0 -42.426
-  }
-  ShapePoint "{6B3455AD0000007D}" {
-   Position -51.962 0 -30.000
-  }
-  ShapePoint "{6B3455AD0000007E}" {
-   Position -57.956 0 -15.529
-  }
-  ShapePoint "{6B3455AD0000007F}" {
-   Position -60.000 0 0.000
-  }
-  ShapePoint "{6B3455AD00000080}" {
-   Position -57.956 0 15.529
-  }
-  ShapePoint "{6B3455AD00000081}" {
-   Position -51.962 0 30.000
-  }
-  ShapePoint "{6B3455AD00000082}" {
-   Position -42.426 0 42.426
-  }
-  ShapePoint "{6B3455AD00000083}" {
-   Position -30.000 0 51.962
-  }
-  ShapePoint "{6B3455AD00000084}" {
-   Position -15.529 0 57.956
   }
  }
  IsClosed 1

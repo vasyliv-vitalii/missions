@@ -1,0 +1,34 @@
+SCR_AIGroup US_Alpha : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 3716.485 147.334 5889.656
+ angles 0 175.626 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000004}Prefabs/Characters/US/Playable_US_SL.et"
+  "{6B3455AE00000005}Prefabs/Characters/US/Playable_US_TL.et"
+  "{6B3455AE00000006}Prefabs/Characters/US/Playable_US_AR.et"
+  "{6B3455AE00000007}Prefabs/Characters/US/Playable_US_GL.et"
+  "{6B3455AE00000009}Prefabs/Characters/US/Playable_US_LAT.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+  "{6B3455AE00000003}Prefabs/Characters/US/Playable_US_Medic.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Альфа"
+}
+GenericEntity : "{6B3455AF00000001}Prefabs/Props/US/BOR_Box_Ammo_US.et" {
+ coords 3723.443 147.173 5887.177
+ angles -0.136 175.655 -1.785
+}
+GenericEntity : "{6B3455AF00000002}Prefabs/Props/US/BOR_Box_Medical_US.et" {
+ coords 3721.948 147.22 5887.063
+ angles -0.136 175.655 -1.785
+}
+GenericEntity : "{6B3455AF00000003}Prefabs/Props/US/BOR_Box_Grenades_US.et" {
+ coords 3720.452 147.267 5886.949
+ angles -0.136 175.655 -1.785
+}

@@ -1,0 +1,30 @@
+SCR_AIGroup US_HQ : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 3718.718 147.288 5899.855
+ angles 0 175.682 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000001}Prefabs/Characters/US/Playable_US_PL.et"
+  "{6B3455AE00000002}Prefabs/Characters/US/Playable_US_RTO.et"
+  "{6B3455AE00000003}Prefabs/Characters/US/Playable_US_Medic.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Штаб"
+}
+GenericEntity : "{6B3455AF00000001}Prefabs/Props/US/BOR_Box_Ammo_US.et" {
+ coords 3722.685 147.165 5897.148
+ angles -0.136 175.655 -1.785
+}
+GenericEntity : "{6B3455AF00000002}Prefabs/Props/US/BOR_Box_Medical_US.et" {
+ coords 3721.189 147.2 5897.034
+ angles -0.068 175.652 -0.893
+}
+GenericEntity : "{6B3455AF00000003}Prefabs/Props/US/BOR_Box_Grenades_US.et" {
+ coords 3719.694 147.228 5896.921
+ angles -0.136 175.655 -1.785
+}

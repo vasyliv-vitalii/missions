@@ -1,0 +1,39 @@
+GenericEntity : "{42894F191BC9EDE1}Prefabs/Props/Core/AmmoBox_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{62A30D148D0D93B0}Assets/Props/Military/AmmoBox/EquipmentBoxWooden_01/EquipmentBoxWooden_Equipment_01.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5476A2F100DF4EFF}" {
+   Attributes SCR_ItemAttributeCollection "{5476CDB2EAD8225E}" {
+    ItemDisplayName SCR_InventoryUIInfo "{54F48AF1F3C103C1}" {
+     Name "Ящик: спорядження"
+     Description "Ящик: спорядження"
+    }
+   }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 10000000
+   MultiSlots {
+    MultiSlotConfiguration "{6B3455B000000016}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{0CF54B9A85D8E0D4}Prefabs/Items/Equipment/Binoculars/Binoculars_M22/Binoculars_M22.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{6B3455B000000017}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{6E35D94130954509}Prefabs/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE_FreeRoamBuilding_Gadget.et"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{6B3455B000000018}" {
+     SlotTemplate InventoryStorageSlot item {
+      Prefab "{33B2DFDCD0EBA3DB}Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_wrench.et"
+     }
+     NumSlots 2
+    }
+   }
+   m_fMaxWeight 10000000
+  }
+ }
+}

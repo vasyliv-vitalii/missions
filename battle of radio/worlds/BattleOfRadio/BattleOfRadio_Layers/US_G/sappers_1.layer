@@ -1,0 +1,30 @@
+SCR_AIGroup US_Sappers_1 : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 3701.528 148.427 5888.519
+ angles 0 175.702 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000005}Prefabs/Characters/US/Playable_US_TL.et"
+  "{6B3455AE0000000E}Prefabs/Characters/US/Playable_US_Sapper.et"
+  "{6B3455AE0000000E}Prefabs/Characters/US/Playable_US_Sapper.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Сапери 1"
+}
+GenericEntity : "{6B3455AF00000001}Prefabs/Props/US/BOR_Box_Ammo_US.et" {
+ coords 3705.495 148.085 5885.812
+ angles 1.365 175.52 -5.477
+}
+GenericEntity : "{6B3455AF00000002}Prefabs/Props/US/BOR_Box_Medical_US.et" {
+ coords 3703.999 148.228 5885.698
+ angles 1.365 175.52 -5.477
+}
+GenericEntity : "{6B3455AF00000004}Prefabs/Props/US/BOR_Box_Demolition_US.et" {
+ coords 3702.504 148.373 5885.584
+ angles 1.365 175.52 -5.477
+}

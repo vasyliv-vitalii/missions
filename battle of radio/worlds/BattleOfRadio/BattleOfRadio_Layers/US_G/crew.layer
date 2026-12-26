@@ -1,0 +1,32 @@
+SCR_AIGroup US_Crew : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ coords 3702.266 148.458 5898.604
+ angles 0 175.889 0
+ m_aUnitPrefabSlots {
+  "{6B3455AE0000000F}Prefabs/Characters/US/Playable_US_CC.et"
+  "{6B3455AE00000010}Prefabs/Characters/US/Playable_US_Crew.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Екіпаж M1025"
+}
+Vehicle "6B34A61FAD7CAC83" : "{3EA6F47D95867114}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB.et" {
+ coords 3707.207 148.452 5869.896
+ angles 1.365 175.52 -5.477
+}
+GenericEntity : "{6B3455AF00000001}Prefabs/Props/US/BOR_Box_Ammo_US.et" {
+ coords 3704.737 148.104 5895.783
+ angles -1.352 175.797 -6.159
+}
+GenericEntity : "{6B3455AF00000002}Prefabs/Props/US/BOR_Box_Medical_US.et" {
+ coords 3703.241 148.278 5895.669
+ angles -1.414 175.826 -7.04
+}
+GenericEntity : "{6B3455AF00000003}Prefabs/Props/US/BOR_Box_Grenades_US.et" {
+ coords 3701.745 148.456 5895.556
+ angles -2.293 175.932 -6.977
+}
