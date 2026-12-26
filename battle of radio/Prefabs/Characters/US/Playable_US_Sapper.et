@@ -1,0 +1,9 @@
+SCR_ChimeraCharacter : "{AE63E4B79FB45DD1}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Sapper.et" {
+ ID "52092032B0E62200"
+ components {
+  EH_LobbyCharacterComponent "{6554FDD43DB961CC}" {
+   m_IsPlayable 1
+   m_Name "Сапер (вибухівка M112)"
+  }
+ }
+}

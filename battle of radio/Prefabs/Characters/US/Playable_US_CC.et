@@ -1,0 +1,9 @@
+SCR_ChimeraCharacter : "{F35F145D4A3F75EF}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_CC.et" {
+ ID "520EC961A090B1EE"
+ components {
+  EH_LobbyCharacterComponent "{6554FDD43DB961CC}" {
+   m_IsPlayable 1
+   m_Name "Командир екіпажу"
+  }
+ }
+}

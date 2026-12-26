@@ -1,0 +1,236 @@
+SCR_AIGroup USSR_1 : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ coords 3772.511 162.847 4475.626
+ angles 0 -21.501 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000014}Prefabs/Characters/USSR/Playable_USSR_SL.et"
+  "{6B3455AE00000015}Prefabs/Characters/USSR/Playable_USSR_Sergeant.et"
+  "{6B3455AE00000016}Prefabs/Characters/USSR/Playable_USSR_AR.et"
+  "{6B3455AE00000017}Prefabs/Characters/USSR/Playable_USSR_GL.et"
+  "{6B3455AE00000019}Prefabs/Characters/USSR/Playable_USSR_LAT.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+  "{6B3455AE00000013}Prefabs/Characters/USSR/Playable_USSR_Medic.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "1 відділення"
+}
+GenericEntity : "{5E6CBF60621C39CD}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Ammunition_USSR.et" {
+ coords 3765.131 162.099 4475.943
+ angles 0 -21.501 0
+}
+GenericEntity : "{7C93700E1AC4C387}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Medical_USSR.et" {
+ coords 3766.527 162.332 4476.493
+ angles 0 -21.501 0
+}
+GenericEntity : "{76153B97A551AADE}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Explosives_USSR.et" {
+ coords 3767.922 162.601 4477.042
+ angles 0 -21.501 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+SCR_AIGroup USSR_2 : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ coords 3789.258 161.808 4482.223
+ angles 0 -21.501 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000014}Prefabs/Characters/USSR/Playable_USSR_SL.et"
+  "{6B3455AE00000015}Prefabs/Characters/USSR/Playable_USSR_Sergeant.et"
+  "{6B3455AE00000016}Prefabs/Characters/USSR/Playable_USSR_AR.et"
+  "{6B3455AE00000017}Prefabs/Characters/USSR/Playable_USSR_GL.et"
+  "{6B3455AE00000019}Prefabs/Characters/USSR/Playable_USSR_LAT.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+  "{6B3455AE00000013}Prefabs/Characters/USSR/Playable_USSR_Medic.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "2 відділення"
+}
+GenericEntity : "{5E6CBF60621C39CD}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Ammunition_USSR.et" {
+ coords 3781.878 162.526 4482.540
+ angles 0 -21.501 0
+}
+GenericEntity : "{7C93700E1AC4C387}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Medical_USSR.et" {
+ coords 3783.274 162.389 4483.090
+ angles 0 -21.501 0
+}
+GenericEntity : "{76153B97A551AADE}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Explosives_USSR.et" {
+ coords 3784.670 162.277 4483.640
+ angles 0 -21.501 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+SCR_AIGroup USSR_HQ : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ coords 3773.385 162.135 4465.222
+ angles 0 -21.501 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000011}Prefabs/Characters/USSR/Playable_USSR_PL.et"
+  "{6B3455AE00000012}Prefabs/Characters/USSR/Playable_USSR_RTO.et"
+  "{6B3455AE00000013}Prefabs/Characters/USSR/Playable_USSR_Medic.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Штаб"
+}
+GenericEntity : "{5E6CBF60621C39CD}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Ammunition_USSR.et" {
+ coords 3768.796 161.595 4466.639
+ angles 0 -21.501 0
+}
+GenericEntity : "{7C93700E1AC4C387}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Medical_USSR.et" {
+ coords 3770.192 161.850 4467.188
+ angles 0 -21.501 0
+}
+GenericEntity : "{76153B97A551AADE}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Explosives_USSR.et" {
+ coords 3771.588 162.104 4467.738
+ angles 0 -21.501 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+SCR_AIGroup USSR_Support : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ coords 3791.528 161.288 4472.369
+ angles 0 -21.501 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000014}Prefabs/Characters/USSR/Playable_USSR_SL.et"
+  "{6B3455AE0000001C}Prefabs/Characters/USSR/Playable_USSR_MG.et"
+  "{6B3455AE0000001D}Prefabs/Characters/USSR/Playable_USSR_AMG.et"
+  "{6B3455AE0000001A}Prefabs/Characters/USSR/Playable_USSR_AT.et"
+  "{6B3455AE0000001B}Prefabs/Characters/USSR/Playable_USSR_AAT.et"
+  "{6B3455AE0000001E}Prefabs/Characters/USSR/Playable_USSR_Sharpshooter.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Підтримка"
+}
+GenericEntity : "{5E6CBF60621C39CD}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Ammunition_USSR.et" {
+ coords 3785.544 162.073 4473.236
+ angles 0 -21.501 0
+}
+GenericEntity : "{7C93700E1AC4C387}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Medical_USSR.et" {
+ coords 3786.939 161.919 4473.786
+ angles 0 -21.501 0
+}
+GenericEntity : "{76153B97A551AADE}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Explosives_USSR.et" {
+ coords 3788.335 161.719 4474.336
+ angles 0 -21.501 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+SCR_AIGroup USSR_Guard : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ coords 3778.446 161.929 4456.468
+ angles 0 -21.501 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000015}Prefabs/Characters/USSR/Playable_USSR_Sergeant.et"
+  "{6B3455AE00000016}Prefabs/Characters/USSR/Playable_USSR_AR.et"
+  "{6B3455AE00000017}Prefabs/Characters/USSR/Playable_USSR_GL.et"
+  "{6B3455AE00000019}Prefabs/Characters/USSR/Playable_USSR_LAT.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+  "{6B3455AE00000018}Prefabs/Characters/USSR/Playable_USSR_Rifleman.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Охорона вежі"
+}
+GenericEntity : "{5E6CBF60621C39CD}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Ammunition_USSR.et" {
+ coords 3772.462 161.605 4457.335
+ angles 0 -21.501 0
+}
+GenericEntity : "{7C93700E1AC4C387}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Medical_USSR.et" {
+ coords 3773.857 161.763 4457.884
+ angles 0 -21.501 0
+}
+GenericEntity : "{76153B97A551AADE}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Explosives_USSR.et" {
+ coords 3775.253 161.932 4458.434
+ angles 0 -21.501 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+SCR_AIGroup USSR_Crew : "{8DE0C0830FE0C33D}Prefabs/Groups/OPFOR/Group_USSR_Base.et" {
+ coords 3792.402 160.956 4461.965
+ angles 0 -21.501 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE0000001F}Prefabs/Characters/USSR/Playable_USSR_CC.et"
+  "{6B3455AE00000020}Prefabs/Characters/USSR/Playable_USSR_Crew.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Екіпаж УАЗ"
+}
+GenericEntity : "{5E6CBF60621C39CD}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Ammunition_USSR.et" {
+ coords 3789.209 161.166 4463.932
+ angles 0 -21.501 0
+}
+GenericEntity : "{7C93700E1AC4C387}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Medical_USSR.et" {
+ coords 3790.605 161.056 4464.482
+ angles 0 -21.501 0
+}
+GenericEntity : "{76153B97A551AADE}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Explosives_USSR.et" {
+ coords 3792.000 160.969 4465.032
+ angles 0 -21.501 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+GenericEntity : "{7C93700E1AC4C388}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Launcher_USSR.et" {
+ coords 3772.137 162.641 4484.077
+ angles 0 -21.501 0
+}
+GenericEntity : "{B728C4AE0E6EB1E8}Prefabs/Props/Military/Arsenal/AmmoBoxes/USSR/AmmoBoxArsenal_Equipment_USSR.et" {
+ coords 3773.998 162.536 4484.810
+ angles 0 -21.501 0
+}
+Vehicle : "{16C1F16C9B053801}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport.et" {
+ coords 3764.384 160.185 4492.845
+ angles 0 -21.501 0
+}
+Vehicle : "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et" {
+ coords 3773.688 160.842 4496.510
+ angles 0 -21.501 0
+}

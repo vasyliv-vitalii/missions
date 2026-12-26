@@ -1,0 +1,59 @@
+SizeLayoutWidgetClass "{6B3455ACD0000010}" {
+ Name "rootFrame"
+ AllowWidthOverride 1
+ WidthOverride 680
+ {
+  OverlayWidgetClass "{6B3455ACD000001B}" {
+   Name "Content"
+   Slot LayoutSlot "{6B3455ACD000001C}" {
+   }
+   {
+    SmartPanelWidgetClass "{6B3455ACD0000011}" {
+     Name "Background"
+     Slot OverlayWidgetSlot "{6B3455ACD0000012}" {
+      HorizontalAlign 3
+      VerticalAlign 3
+     }
+     Opacity 0.95
+     Color 0.0075 0.0123 0.0145 1
+     style rounded_4px
+    }
+    VerticalLayoutWidgetClass "{6B3455ACD0000013}" {
+     Name "VerticalLayout"
+     Slot OverlayWidgetSlot "{6B3455ACD0000014}" {
+      HorizontalAlign 3
+      VerticalAlign 0
+      Padding 16 14 16 14
+     }
+     {
+      RichTextWidgetClass "{6B3455ACD0000015}" {
+       Name "Title"
+       Slot LayoutSlot "{6B3455ACD0000016}" {
+       }
+       "Font Size" 22
+       "Min Font Size" 22
+       Color 1 1 1 1
+       FontProperties FontProperties "{6B3455ACD0000017}" {
+        Font "{EABA4FE9D014CCEF}UI/Fonts/RobotoCondensed/RobotoCondensed_Bold.fnt"
+       }
+      }
+      RichTextWidgetClass "{6B3455ACD0000018}" {
+       Name "Text"
+       Slot LayoutSlot "{6B3455ACD0000019}" {
+        Padding 0 10 0 0
+       }
+       "Ignore Cursor" 0
+       "Font Size" 18
+       "Min Font Size" 18
+       Wrap 1
+       Color 0.92 0.92 0.92 1
+       FontProperties FontProperties "{6B3455ACD000001A}" {
+        Font "{3E7733BAC8C831F6}UI/Fonts/RobotoCondensed/RobotoCondensed_Regular.fnt"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

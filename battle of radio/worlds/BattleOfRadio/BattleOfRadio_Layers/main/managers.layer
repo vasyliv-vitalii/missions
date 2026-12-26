@@ -1,0 +1,75 @@
+SCR_AIWorld : "{70CCCF16487C927F}Prefabs/AI/SCR_AIWorld_Eden.et" {
+ components {
+  NavmeshWorldComponent "{5584F30E67F617AD}" {
+   NavmeshSettings NavmeshWorld "{50FC63BEBE3973C5}" {
+    NavmeshFilesConfig BaseNavmeshFilesConfig "{5AF8B9A1594F5532}" : "{8BBC73472092902E}Configs/Navmesh/Navmesh_GM_Eden_Soldier.conf" {
+    }
+   }
+  }
+  NavmeshWorldComponent "{5584F30EEFEE1223}" {
+   NavmeshSettings ChimeraNavmeshWorld "{50FC63BEBE3973C5}" {
+    NavmeshFilesConfig BaseNavmeshFilesConfig "{5CF6FEFBD1A09749}" {
+     NavmeshFile "{C35ECF3276824654}worlds/GameMaster/Navmeshes/GM_Eden_vehicles.nmn"
+    }
+   }
+  }
+ }
+ coords 0 0 0
+ Formations {
+  AIFormationDefinition "{6B3455AD00000085}" {
+   Name "BOR_Row"
+   Offsets {
+    0 0 0 -1.5 0 0 -3 0 0 -4.5 0 0 -6 0 0 -7.5 0 0 -9 0 0 -10.5 0 0 -12 0 0 -13.5 0 0 -15 0 0 -16.5 0 0
+   }
+  }
+ }
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 0 0 0
+}
+EH_LobbyGameMode EH_GameMode_Lobby1 : "{7240BE4FAD1572F0}Prefabs/MP/Modes/EH_GameMode_Lobby.et" {
+ components {
+  BOR_RadioTowerObjectiveComponent "{6B3455AD00000086}" {
+   m_vTowerPosition 3841 163 4312
+   m_sAttackers "US"
+   m_sDefenders "USSR"
+   m_iBattleMinutes 60
+  }
+ }
+ coords 3841 170 4312
+ m_aDisabledResourceTypes {
+  SUPPLIES
+ }
+ m_MissionInfoLocation "Everon, Wolf Hill"
+ m_CommonFreezetime 300
+ m_ShowCommonFreezetimeForAll 1
+ m_MissionDescriptions {
+  EH_MissionDescription "{6B3455AD00000087}" {
+   m_Layout "{6B3455ACC0000001}UI/layouts/BOR_MissionDescriptionText.layout"
+   m_Title "Правила місії"
+   m_Text "Дотримуйтеся правил діскорду SFD та правил TVT. Усі правила наведені в діскорді проєкту. За недотримання правил для порушників будуть винесені покарання."
+   m_ShowForEveryone 1
+  }
+  EH_MissionDescription "{6B3455AD00000088}" {
+   m_Layout "{6B3455ACC0000001}UI/layouts/BOR_MissionDescriptionText.layout"
+   m_Title "Умовні позначки на мапі"
+   m_Text "-- Відступ за ЗЕЛЕНУ ЛІНІЮ заборонений: 30 секунд на повернення<br/>-- Оборона не відходить від вежі далі ніж на 700 м<br/>-- Червона зона: район радіовежі<br/>-- На початку бою 5 хвилин загального фризтайму"
+   m_ShowForEveryone 1
+  }
+  EH_MissionDescription "{6B3455AD00000089}" {
+   m_Layout "{6B3455ACC0000001}UI/layouts/BOR_MissionDescriptionText.layout"
+   m_Title "Умови перемоги"
+   m_Text "Атака (US):<br/>-- протягом 60 хв підірвати радіовежу<br/>-- вежу руйнує лише закладена вибухівка, її несуть сапери<br/>-- гранатомети, гранати та техніка вежі не шкодять<br/><br/>Оборона (USSR):<br/>-- не дати підірвати радіовежу протягом 60 хв<br/><br/>Бій завершується автоматично після підриву вежі або коли вийде час."
+   m_ShowForEveryone 1
+  }
+  EH_MissionDescription "{6B3455AD0000008A}" {
+   m_Layout "{6B3455ACC0000001}UI/layouts/BOR_MissionDescriptionText.layout"
+   m_Title "Старт атаки"
+   m_Text "-- Сині зони: два старти атаки, на півночі та сході<br/>-- Їх бачить лише сторона атаки"
+   m_ShowForEveryone 0
+   m_TargetFactions {
+    "US"
+   }
+  }
+ }
+}

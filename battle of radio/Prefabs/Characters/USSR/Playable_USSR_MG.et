@@ -1,0 +1,9 @@
+SCR_ChimeraCharacter : "{96C784C502AC37DA}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_MG.et" {
+ ID "200D264F0EEA1A28"
+ components {
+  EH_LobbyCharacterComponent "{6554FDD43DB961CC}" {
+   m_IsPlayable 1
+   m_Name "Кулеметник ПКМ"
+  }
+ }
+}

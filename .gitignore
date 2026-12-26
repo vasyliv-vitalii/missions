@@ -1,0 +1,11 @@
+# У репозиторій потрапляють лише місії, перелічені нижче.
+# Щоб додати нову, допишіть рядок:  !/Назва папки/
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+
+!/battle of radio/
+
+# Workbench створює цей файл сам
+resourceDatabase.rdb

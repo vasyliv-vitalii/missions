@@ -1,0 +1,157 @@
+SCR_AIGroup US_Alpha : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ coords 3724.739 147.145 5890.284
+ angles 0 175.651 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000004}Prefabs/Characters/US/Playable_US_SL.et"
+  "{6B3455AE00000005}Prefabs/Characters/US/Playable_US_TL.et"
+  "{6B3455AE00000006}Prefabs/Characters/US/Playable_US_AR.et"
+  "{6B3455AE00000007}Prefabs/Characters/US/Playable_US_GL.et"
+  "{6B3455AE00000009}Prefabs/Characters/US/Playable_US_LAT.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+  "{6B3455AE00000003}Prefabs/Characters/US/Playable_US_Medic.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Альфа"
+}
+GenericEntity : "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et" {
+ coords 3731.697 146.975 5887.805
+ angles 0 175.651 0
+}
+GenericEntity : "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et" {
+ coords 3730.202 147.020 5887.691
+ angles 0 175.651 0
+}
+GenericEntity : "{1A942A9E6D0CD0F2}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Explosives_US.et" {
+ coords 3728.706 147.045 5887.577
+ angles 0 175.651 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+SCR_AIGroup US_Sappers_1 : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ coords 3709.782 147.652 5889.147
+ angles 0 175.651 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000005}Prefabs/Characters/US/Playable_US_TL.et"
+  "{6B3455AE0000000E}Prefabs/Characters/US/Playable_US_Sapper.et"
+  "{6B3455AE0000000E}Prefabs/Characters/US/Playable_US_Sapper.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Сапери 1"
+}
+GenericEntity : "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et" {
+ coords 3713.749 147.498 5886.440
+ angles 0 175.651 0
+}
+GenericEntity : "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et" {
+ coords 3712.253 147.572 5886.326
+ angles 0 175.651 0
+}
+GenericEntity : "{1A942A9E6D0CD0F2}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Explosives_US.et" {
+ coords 3710.758 147.649 5886.212
+ angles 0 175.651 0
+}
+SCR_AIGroup US_HQ : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ coords 3726.972 146.993 5900.483
+ angles 0 175.651 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE00000001}Prefabs/Characters/US/Playable_US_PL.et"
+  "{6B3455AE00000002}Prefabs/Characters/US/Playable_US_RTO.et"
+  "{6B3455AE00000003}Prefabs/Characters/US/Playable_US_Medic.et"
+  "{6B3455AE00000008}Prefabs/Characters/US/Playable_US_Rifleman.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Штаб"
+}
+GenericEntity : "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et" {
+ coords 3730.939 146.900 5897.776
+ angles 0 175.651 0
+}
+GenericEntity : "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et" {
+ coords 3729.443 146.960 5897.662
+ angles 0 175.651 0
+}
+GenericEntity : "{1A942A9E6D0CD0F2}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Explosives_US.et" {
+ coords 3727.948 147.009 5897.549
+ angles 0 175.651 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+SCR_AIGroup US_Crew : "{EACD97CF4A702FAE}Prefabs/Groups/BLUFOR/Group_US_Base.et" {
+ coords 3710.520 147.662 5899.232
+ angles 0 175.651 0
+ components {
+  AIFormationComponent "{507E9DC12F541FE6}" {
+   DefaultFormation "BOR_Row"
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{6B3455AE0000000F}Prefabs/Characters/US/Playable_US_CC.et"
+  "{6B3455AE00000010}Prefabs/Characters/US/Playable_US_Crew.et"
+ }
+ m_bDeleteWhenEmpty 0
+ m_bDeleteIfNoPlayer 0
+ m_GroupName "Екіпаж M1025"
+}
+GenericEntity : "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et" {
+ coords 3712.991 147.460 5896.411
+ angles 0 175.651 0
+}
+GenericEntity : "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et" {
+ coords 3711.495 147.536 5896.297
+ angles 0 175.651 0
+}
+GenericEntity : "{1A942A9E6D0CD0F2}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Explosives_US.et" {
+ coords 3709.999 147.628 5896.184
+ angles 0 175.651 0
+ components {
+  SCR_ArsenalComponent "{589F01C9C8D4A475}" {
+   m_eSupportedArsenalItemTypes 520
+  }
+ }
+}
+GenericEntity : "{C026AEDDA55DB43C}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Launcher_US.et" {
+ coords 3722.604 147.191 5882.099
+ angles 0 175.651 0
+}
+GenericEntity : "{0FC1D6E9B592F75D}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Equipment_US.et" {
+ coords 3720.609 147.284 5881.947
+ angles 0 175.651 0
+}
+Vehicle : "{F1FBD0972FA5FE09}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transport.et" {
+ coords 3732.412 146.900 5871.813
+ angles 0 175.651 0
+}
+Vehicle : "{F1FBD0972FA5FE09}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transport.et" {
+ coords 3725.432 147.258 5871.282
+ angles 0 175.651 0
+}
+Vehicle : "{3EA6F47D95867114}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB.et" {
+ coords 3715.461 147.922 5870.524
+ angles 0 175.651 0
+}
